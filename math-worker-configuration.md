@@ -1,6 +1,4 @@
 
-# Math worker configuration
-
 This set of documentation is currently incomplete, but describes a couple of the more important bits of configuration in the system.
 
 ## Environment variables
