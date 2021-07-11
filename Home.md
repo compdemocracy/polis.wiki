@@ -5,7 +5,7 @@ There are some additional docs in the codebase at [`/docs`](https://github.com/c
 
 ## math content
 
-For development environment setup, please look at the [math README](https://github.com/compdemocracy/polis/tree/dev/math/README.md)
+For development environment setup, please look at the [math README](https://github.com/compdemocracy/polis/tree/dev/math/README.md).
 For more detailed information about the the math codebase itself, see the following:
 
 * [[math worker architecture]]
