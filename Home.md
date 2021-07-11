@@ -2,4 +2,4 @@ Welcome to the polis wiki!
 
 ## math content
 
-* [[configuration]]
+* [[math worker configuration]]
