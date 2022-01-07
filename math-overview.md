@@ -31,6 +31,6 @@ The output of the `conv-update` process is a new `conv` map, with the following 
 
 The following figure represents the flow of data in the `small-conv-update-graph`:
 
-![conversation update graph](img/conv-update-graph.svg)
+![conversation update graph](img/conv-comp-graph.svg)
 
 Note that this figure is generated directly from the `small-conv-update-graph` (one of the advantages of the computational flow being specified as a data structure).
