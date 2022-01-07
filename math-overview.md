@@ -9,4 +9,4 @@
 
 ## algorithm overview
 
-![conversation update graph](img/conv-update-graph.png)
+![conversation update graph](img/conv-comp-graph.png)
