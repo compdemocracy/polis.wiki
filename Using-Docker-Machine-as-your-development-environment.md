@@ -9,7 +9,7 @@ You can follow [this tutorial][dm-tut] for an overview of how to take advantage 
 
    [dm-tut]: https://www.digitalocean.com/community/tutorials/how-to-provision-and-manage-remote-docker-hosts-with-docker-machine-on-ubuntu-16-04
 
-#### check your ip
+### check your ip
 
 Once you have things running, you'll want to check your IP address, as you'll need this to interact with your development environment:
 
